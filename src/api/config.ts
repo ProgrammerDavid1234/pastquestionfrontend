@@ -1,2 +1,2 @@
 
-export const API_BASE_URL = "https://pastquestionbackend.onrender.com";
+export const API_BASE_URL = "https://nacospq.onrender.com";
